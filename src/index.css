@@ -1,0 +1,99 @@
+/* 1. Import Brand Fonts */
+@import url('https://googleapis.com');
+
+/* 2. Brand Color Palette Variables */
+:root {
+  --primary-green: #495e57;
+  --primary-yellow: #f4ce14;
+  --secondary-peach: #ee9972;
+  --secondary-tan: #fbdabb;
+  --secondary-light: #edefee;
+  --secondary-dark: #333333;
+}
+
+/* Sticky Footer Layout Structure */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Forces container to span full screen height */
+}
+
+.page-content {
+  flex: 1; /* Pushes the footer down on short pages like Login */
+}
+
+/* 4. Typography Rules */
+
+/* --- Markazi Text (Headings) --- */
+.display-title {
+  font-family: 'Markazi Text', serif;
+  font-size: 64pt;
+  font-weight: 500;
+  color: var(--primary-green);
+  line-height: 1;
+  margin: 0;
+}
+
+.sub-title {
+  font-family: 'Markazi Text', serif;
+  font-size: 40pt;
+  font-weight: 400;
+  color: var(--secondary-dark);
+  margin-top: -5px; /* Keeps it visually close to display title */
+}
+
+/* --- Karla Text (UI & Content) --- */
+body {
+  font-family: 'Karla', sans-serif;
+  color: var(--secondary-dark);
+}
+
+.lead-text {
+  font-family: 'Karla', sans-serif;
+  font-size: 18pt;
+  font-weight: 500;
+  color: var(--secondary-dark);
+}
+
+.section-title {
+  font-family: 'Karla', sans-serif;
+  font-size: 20pt;
+  font-weight: 800; /* Extra Bold */
+  text-transform: uppercase;
+  color: var(--primary-green);
+}
+
+.category-title {
+  font-family: 'Karla', sans-serif;
+  font-size: 16pt;
+  font-weight: 800; /* Extra Bold */
+  color: var(--secondary-dark);
+}
+
+.card-title {
+  font-family: 'Karla', sans-serif;
+  font-size: 18pt;
+  font-weight: 700; /* Bold */
+  color: var(--secondary-dark);
+}
+
+.paragraph-text {
+  font-family: 'Karla', sans-serif;
+  font-size: 16pt;
+  font-weight: 400; /* Regular */
+  line-height: 1.5;
+  max-width: 65ch; /* Automatically caps line width to 65 characters */
+}
+
+.highlight-text {
+  font-family: 'Karla', sans-serif;
+  font-size: 16pt;
+  font-weight: 500; /* Medium */
+  color: var(--secondary-peach);
+}

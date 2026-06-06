@@ -1,0 +1,85 @@
+.reservation-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.reservation-container .section-title {
+  margin-bottom: 12px;
+}
+
+.reservation-container .paragraph-text {
+  margin-bottom: 30px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: var(--primary-green); /* Primary Branding Surface Background */
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Force light layout context readability rules on form field captions */
+.form-group label {
+  color: var(--secondary-light) !important; 
+}
+
+.form-group input, 
+.form-group select {
+  font-family: 'Karla', sans-serif;
+  font-size: 16pt;
+  padding: 12px;
+  border: 1px solid var(--secondary-tan);
+  border-radius: 8px;
+  background-color: var(--secondary-light);
+  color: var(--secondary-dark);
+  outline: none;
+}
+
+.form-group input:focus, 
+.form-group select:focus {
+  border: 2px solid var(--primary-yellow);
+}
+
+/* Primary Highlight Action button formatting rule matching layout constraints */
+.submit-btn {
+  font-family: 'Karla', sans-serif;
+  font-size: 18pt;
+  font-weight: 700;
+  background-color: var(--primary-yellow);
+  color: var(--secondary-dark);
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: var(--secondary-peach);
+  color: var(--secondary-light);
+}
+
+/* Styling layout for error elements */
+.error-message-text {
+  font-family: 'Karla', sans-serif;
+  font-size: 14pt;
+  font-weight: 700;
+  color: #FFD2D2; /* Light readable alert contrast on green background */
+  margin-top: 4px;
+}
+
+/* Alter configuration framework if field state is bad */
+.form-group.has-error input {
+  border: 2px solid #FF8888 !important;
+  background-color: #FFF0F0;
+}

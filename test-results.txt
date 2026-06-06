@@ -1,0 +1,23 @@
+﻿
+> brian-test@0.0.0 test
+> jest --no-cache
+
+node.exe : PASS src/components/BookingPage.test.jsx
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Users\shuhu\AppData\Roaming\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS src/components/BookingPage.test.j 
+   sx:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  BookingPage Validation Handling
+    ΓêÜ renders the form inputs and submit button correctly (91 ms)
+    ΓêÜ displays an error message when selecting a date in the past (16 ms)
+    ΓêÜ displays an error message when guests exceed the limit of 10 (10 ms)
+    ΓêÜ successfully fires browser alert when valid data is processed (9 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       4 passed, 4 total
+Snapshots:   0 total
+Time:        1.082 s
+Ran all test suites.

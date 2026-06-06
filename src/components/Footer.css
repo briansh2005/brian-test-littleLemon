@@ -1,0 +1,54 @@
+.main-footer {
+  background-color: var(--secondary-dark); /* #333333 */
+  color: var(--secondary-light); /* #EDEFEE */
+  padding: 50px 20px;
+  margin-top: auto; /* Ensures footer is anchored lower under layout structures */
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.logo-text-footer {
+  font-family: 'Markazi Text', serif;
+  font-size: 40pt;
+  font-weight: 700;
+  line-height: 0.9;
+  color: var(--primary-yellow);
+}
+
+.footer-title {
+  color: var(--primary-yellow); /* !important, Forces yellow onto section labels */
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links a {
+  font-family: 'Karla', sans-serif;
+  font-size: 16pt;
+  color: var(--secondary-light);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer-links a:hover {
+  color: var(--secondary-peach);
+}
+
+.footer-text {
+  color: var(--secondary-light); /* !important */
+  margin: 0 0 12px 0;
+}

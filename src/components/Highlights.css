@@ -1,0 +1,77 @@
+.specials-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.specials-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.online-menu-btn {
+  font-family: 'Karla', sans-serif;
+  font-size: 16pt;
+  font-weight: 700;
+  background-color: var(--primary-yellow);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.specials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.special-card {
+  background-color: var(--secondary-light);
+  border-radius: 16px 16px 0 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-image-wrapper img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.card-description {
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.order-delivery-btn {
+  font-family: 'Karla', sans-serif;
+  font-size: 16pt;
+  font-weight: 700;
+  background: none;
+  border: none;
+  color: var(--secondary-dark);
+  cursor: pointer;
+  text-align: left;
+  padding: 0;
+}
+
+.order-delivery-btn:hover {
+  color: var(--secondary-peach);
+}
